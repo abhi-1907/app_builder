@@ -1,0 +1,9 @@
+
+ollama
+streamlit
+requests
+pydantic
+fastapi
+python-dotenv
+uvicorn
+
